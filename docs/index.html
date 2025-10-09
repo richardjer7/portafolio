@@ -72,38 +72,34 @@
   </header>
 
   <main class="container">
-    <!-- HERO / PRESENTACIÓN -->
+    <!-- HERO / PRESENTACION -->
     <section id="sobre-mi" class="hero">
       <article class="card" tabindex="0" aria-labelledby="title-sobre">
-        <h2 id="title-sobre">Hola, soy Richard 👋</h2>
-        <p>
-          Ingeniero Civil Industrial con enfoque en <strong>Machine Learning aplicado</strong> y <strong>explicabilidad de modelos</strong>.
-          Desarrollo soluciones con <em>Python, scikit-learn, SHAP, LIME y MLOps básico</em>.
-          Me interesa crear modelos útiles, éticos y entendibles.
-        </p>
+        <h2 id="title-sobre">Hola, soy Richard Castro</h2>
+        <p>Ingeniero civil industrial dedicado a machine learning explicable y analitica aplicada. Conecto modelos con negocio manteniendo pipelines reproducibles y documentacion clara.</p>
         <div class="stack" aria-label="Habilidades">
           <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">scikit-learn</span>
-          <span class="tag">Matplotlib</span><span class="tag">SHAP</span><span class="tag">LIME</span>
-          <span class="tag">Git/GitHub</span><span class="tag">VS Code</span>
+          <span class="tag">Matplotlib</span><span class="tag">TensorFlow</span><span class="tag">SHAP</span>
+          <span class="tag">LIME</span><span class="tag">Git/GitHub</span>
         </div>
-        <div class="kpis" role="list" aria-label="Indicadores rápidos">
-          <div class="kpi" role="listitem">+12 años TI/Proyectos</div>
-          <div class="kpi" role="listitem">Portafolio ML en progreso</div>
-          <div class="kpi" role="listitem">Foco: Interpretabilidad</div>
+        <div class="kpis" role="list" aria-label="Indicadores rapidos">
+          <div class="kpi" role="listitem">12+ anios en TI y proyectos</div>
+          <div class="kpi" role="listitem">Modelos con foco en interpretabilidad</div>
+          <div class="kpi" role="listitem">Portafolio en evolucion continua</div>
         </div>
         <a class="cta" href="https://github.com/richardjer7/portafolio" target="_blank" rel="noopener">Ver repositorio general</a>
       </article>
-      <aside class="card" aria-label="Datos rápidos">
-        <h3>Qué hago</h3>
+      <aside class="card" aria-label="Resumen profesional">
+        <h3>Como aporto</h3>
         <ul>
-          <li>Modelos de clasificación y evaluación robusta.</li>
-          <li>Explicabilidad con <strong>SHAP</strong> y <strong>LIME</strong>.</li>
-          <li>Buenas prácticas: <code>Pipeline</code>, validación y ética.</li>
+          <li>Diseno soluciones basadas en datos con comunicacion clara.</li>
+          <li>Integro buenas practicas: pipelines, versionamiento y testing.</li>
+          <li>Acompano la adopcion explicando limites y riesgos de sesgo.</li>
         </ul>
-        <h3>Busco</h3>
+        <h3>Disponible para</h3>
         <ul>
-          <li>Proyectos donde la transparencia del modelo sea clave.</li>
-          <li>Equipos que valoren calidad técnica y documentación.</li>
+          <li>Equipos que requieran modelos auditables y trazables.</li>
+          <li>Iniciativas de data science con enfasis en impacto de negocio.</li>
         </ul>
       </aside>
     </section>
@@ -112,67 +108,112 @@
     <section id="proyectos" class="grid" aria-labelledby="title-proy">
       <h2 id="title-proy" class="span-12">Proyectos</h2>
 
-      <!-- Proyecto 1 -->
       <article class="card proj span-12" tabindex="0" aria-labelledby="p1-title">
         <header>
-          <h3 id="p1-title">Proyecto 1 — Modelo de riesgo cardíaco con interpretabilidad</h3>
-          <p class="muted">Módulo 9 · RandomForest · SHAP & LIME · Ética/Equidad</p>
+          <h3 id="p1-title">Modelo de riesgo cardiaco con interpretabilidad</h3>
+          <p class="muted">Modulo 9 - Clasificacion tabular - Interpretabilidad</p>
         </header>
 
         <div class="grid">
           <div class="span-7">
-            <p><strong>Descripción:</strong> Clasificador binario entrenado sobre el dataset público
-              <em>Heart Failure Prediction</em>. Se optimizó el flujo con <code>Pipeline</code>, se
-              evaluó en test y se explicaron decisiones a nivel global y local.</p>
-            <p><strong>Objetivos:</strong></p>
+            <p><strong>Descripcion:</strong> Clasificador binario entrenado sobre Heart Failure Prediction. Incluye pipeline reproducible, evaluacion controlada y explicaciones globales y locales.</p>
+            <p><strong>Enfoque:</strong></p>
             <ul>
-              <li>Construir un modelo sólido y evitar fugas de información.</li>
-              <li>Explicar predicciones con SHAP (global/local) y LIME (local).</li>
-              <li>Discutir riesgos de sesgo (sexo/edad) y comunicar límites del modelo.</li>
+              <li>Prevencion de fugas de informacion con separacion train/test y control de semillas.</li>
+              <li>Explicaciones SHAP (beeswarm y waterfall) y LIME tabular para casos individuales.</li>
+              <li>Analisis de posibles sesgos por sexo y edad con recomendaciones de uso.</li>
             </ul>
-            <p><strong>Tecnologías:</strong> Python, pandas, scikit-learn, SHAP, LIME, Matplotlib, VS Code, GitHub.</p>
-
-            <p><strong>Métricas (test):</strong></p>
-            <ul>
-              <li>Accuracy: <strong>0.82</strong></li>
-              <li>Clase 0 — Precisión: <strong>0.95</strong>, Recall: <strong>0.64</strong>, F1: <strong>0.77</strong></li>
-              <li>Clase 1 — Precisión: <strong>0.76</strong>, Recall: <strong>0.97</strong>, F1: <strong>0.85</strong></li>
-              <li>Confusión: TN=18, FP=10, FN=1, TP=32 (recall alto en positivos → útil para “screening”).</li>
-            </ul>
-
-            <p><strong>Reflexión:</strong> Las variables con mayor impacto son
-              <code>cp</code>, <code>thall</code>, <code>caa</code>, <code>oldpeak</code> y <code>thalachh</code>.
-              Para el <strong>paciente 6</strong>, <em>oldpeak</em> y <em>thall</em> elevan el riesgo; <em>thalachh</em> y <em>slp</em> amortiguan parcialmente.
-              Se recomienda monitorear métricas por subgrupos (sexo) y comunicar el uso como apoyo clínico, no diagnóstico.</p>
-
+            <p><strong>Tecnologias:</strong> Python, pandas, scikit-learn, SHAP, LIME, Matplotlib.</p>
             <div class="stack">
-              <a class="cta" href="https://github.com/richardjer7/portafolio/tree/main/m9-evalmod-modelo-riesgo-cardiaco" target="_blank" rel="noopener">Ver código y notebook</a>
+              <a class="cta" href="https://github.com/richardjer7/portafolio/tree/main/m9-evalmod-modelo-riesgo-cardiaco" target="_blank" rel="noopener">Ver codigo y notebook</a>
               <a class="tag" href="https://raw.githubusercontent.com/jbrun0r/predicting-heart-disease/main/heart.csv" target="_blank" rel="noopener">Dataset</a>
               <span class="tag">Licencia: Apache-2.0</span>
             </div>
           </div>
 
           <div class="span-5">
-            <figure class="card" style="padding:14px" aria-describedby="cap1">
-              <img src="https://img.shields.io/badge/ML-Interpretabilidad-5aa9e6" alt="Insignia ML Interpretabilidad" />
-              <figcaption id="cap1" style="color:var(--muted);margin-top:6px">
-                Proyecto con explicabilidad global (beeswarm, mean|SHAP|) y local (waterfalls).
-              </figcaption>
-            </figure>
+            <div class="card" style="padding:16px" aria-label="Metricas clave proyecto cardiaco">
+              <h4 style="margin:0 0 8px;font-size:16px;">Metricas clave</h4>
+              <ul style="margin:0;padding-left:18px;line-height:1.5;">
+                <li>Accuracy: 0.82</li>
+                <li>F1 clase positiva: 0.85</li>
+                <li>Recall clase positiva: 0.97</li>
+              </ul>
+            </div>
           </div>
         </div>
       </article>
 
-      <!-- Placeholder Proyecto 2 -->
-      <article class="card proj span-12" aria-label="Proyecto 2 (en preparación)">
-        <h3>Proyecto 2 — (próximamente)</h3>
-        <p>Aquí sumaré el segundo proyecto del portafolio.</p>
+      <article class="card proj span-12" tabindex="0" aria-labelledby="p2-title">
+        <header>
+          <h3 id="p2-title">Transfer learning en vision con EfficientNet</h3>
+          <p class="muted">Modulo 7 - Vision computacional - TensorFlow</p>
+        </header>
+
+        <div class="grid">
+          <div class="span-7">
+            <p><strong>Descripcion:</strong> Clasificador de cinco especies de flores usando EfficientNetB0 congelada como extractor y una cabeza densa ligera. Dataset local <code>flower_photos</code> y entrenamiento con <code>image_dataset_from_directory</code>.</p>
+            <p><strong>Enfoque:</strong></p>
+            <ul>
+              <li>Preprocesamiento con <code>preprocess_input</code> y batches balanceados.</li>
+              <li>Capas personalizadas: global average pooling, dropout y densa softmax.</li>
+              <li>Analisis de errores y top-3 predicciones para cada clase.</li>
+            </ul>
+            <p><strong>Tecnologias:</strong> TensorFlow, Keras, NumPy, Matplotlib, scikit-learn.</p>
+            <div class="stack">
+              <a class="cta" href="https://github.com/richardjer7/portafolio/tree/main/m7s4-actividad-transferlearning-flowers" target="_blank" rel="noopener">Ver codigo y notebook</a>
+              <a class="tag" href="https://storage.googleapis.com/download.tensorflow.org/example_images/flower_photos.tgz" target="_blank" rel="noopener">Dataset</a>
+              <span class="tag">Licencia: Apache-2.0</span>
+            </div>
+          </div>
+
+          <div class="span-5">
+            <div class="card" style="padding:16px" aria-label="Metricas clave proyecto vision">
+              <h4 style="margin:0 0 8px;font-size:16px;">Metricas clave</h4>
+              <ul style="margin:0;padding-left:18px;line-height:1.5;">
+                <li>Accuracy validacion: 0.93</li>
+                <li>F1 macro: 0.93</li>
+                <li>Clases: daisy, dandelion, roses, sunflowers, tulips</li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </article>
 
-      <!-- Placeholder Proyecto 3 -->
-      <article class="card proj span-12" aria-label="Proyecto 3 (en preparación)">
-        <h3>Proyecto 3 — (próximamente)</h3>
-        <p>Aquí sumaré el tercer proyecto del portafolio.</p>
+      <article class="card proj span-12" tabindex="0" aria-labelledby="p3-title">
+        <header>
+          <h3 id="p3-title">PCA para riesgo crediticio</h3>
+          <p class="muted">Modulo 6 - Analisis exploratorio - PCA</p>
+        </header>
+
+        <div class="grid">
+          <div class="span-7">
+            <p><strong>Descripcion:</strong> Reduccion de ocho variables socioeconomicas de solicitantes de credito mediante Analisis de Componentes Principales. Incluye escalado con <code>StandardScaler</code>, scree plot y biplot interpretables.</p>
+            <p><strong>Enfoque:</strong></p>
+            <ul>
+              <li>Varianza acumulada de 71% con dos componentes y 84% con tres.</li>
+              <li>Interpretacion de PC1 como estabilidad y PC2 como equilibrio deuda versus educacion.</li>
+              <li>Deteccion visual de grupos y posibles outliers para priorizar analisis.</li>
+            </ul>
+            <p><strong>Tecnologias:</strong> Python, pandas, scikit-learn, Matplotlib.</p>
+            <div class="stack">
+              <a class="cta" href="https://github.com/richardjer7/portafolio/tree/main/m6s3-actividad-modelo-riesgo-crediticio" target="_blank" rel="noopener">Ver codigo y notebook</a>
+              <span class="tag">Dataset: BankData.csv</span>
+              <span class="tag">Licencia: Apache-2.0</span>
+            </div>
+          </div>
+
+          <div class="span-5">
+            <div class="card" style="padding:16px" aria-label="Metricas clave proyecto PCA">
+              <h4 style="margin:0 0 8px;font-size:16px;">Indicadores</h4>
+              <ul style="margin:0;padding-left:18px;line-height:1.5;">
+                <li>PC1 varianza: 44.3%</li>
+                <li>PC2 varianza: 26.6%</li>
+                <li>PC3 varianza: 13.1%</li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </article>
     </section>
 
@@ -182,9 +223,8 @@
       <p>¿Colaboramos? Escríbeme por GitHub o LinkedIn.</p>
       <div class="stack">
         <a class="cta" href="https://github.com/richardjer7" target="_blank" rel="noopener">GitHub: @richardjer7</a>
-        <!-- Reemplaza por tu LinkedIn -->
-        <a class="tag" href="#" aria-disabled="true">LinkedIn (agregar enlace)</a>
-        <span class="tag">Email (opcional)</span>
+        <a class="tag" href="https://www.linkedin.com/in/richardcastroi/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="tag" href="mailto:richard.castro@mat.uc.cl?subject=Contacto%20desde%20portafolio" target="_blank" rel="noopener">Email</a>
       </div>
     </section>
 
